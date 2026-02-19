@@ -21,8 +21,8 @@ Right now this is just for testing. */
 }
 const testUser = {
   id: "1",
-  email: "agermidenga@gmail.com",
-  password: "37112486@Ager",
+  email: process.env.EMAIL,
+  password: process.env.PASSWORD
 };
 
 const loginSchema = z.object({
